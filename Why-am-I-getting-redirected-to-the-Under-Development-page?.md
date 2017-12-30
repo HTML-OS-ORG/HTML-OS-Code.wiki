@@ -5,7 +5,7 @@ If you were lead there without it being Under Development, then you can submit a
 **For HTML-OS Devs**
 To mark a page as Under Development, insert this code into the page:
 
-...
+...                                  
 <body onload="Redirect()">
 ...
 <script>
@@ -13,4 +13,8 @@ To mark a page as Under Development, insert this code into the page:
 function Redirect() {
 window.location("https://html-os-org.github.io/html-os-code/in-devlopment.html");
 }
+</script>
+...
+
+Warning: This has been malformatted. You may need to see the website for it to make sense.
 
